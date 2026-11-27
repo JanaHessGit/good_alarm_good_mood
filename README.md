@@ -10,6 +10,7 @@ Android first. An iPhone build works with limits (see the end).
 
 ---
 
+
 ## App logic at a glance
 
 ```
